@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Password Generator with options">
+    <meta name="keywords" content="password, making a password">
+    <meta name="author" content="Mahmoud Ahmed">
+    <link rel="shortcut icon" href="password.webp" type="image/x-icon">
+    <title>Password Generator with options</title>
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Password Generator with options App</h1>
+        </div>
+    </header>
+    <section class="big-box">
+        <div class="container">
+           <div class="box">
+             <div class="top-box">
+                <div class="col">
+                     <p>password length</p>
+                    <input type="number"  id="password-length" placeholder="Password Length [1, 32]" oninput="checklength()" >
+                </div>
+               
+
+
+                <div class="col-1">
+                    <p>Numbers</p>
+                    <input type="checkbox">
+                </div>
+                <div class="col-2">
+                    <p>special chars</p>
+                    <input type="checkbox">
+                </div>
+            </div>
+            <div class="bottom-box">
+                <button id="generate-password" onclick="generatePassword()">Generate Password</button>
+            </div>
+               <div class="btn">
+                <button id="btn-delete" onclick="deletePassword()">Delete All</button>
+            </div>
+            <div class="password-box">
+                <p id="password">Password will Appear Here</p>
+            </div>
+         
+            <div class="allpassword">
+
+            </div>
+           </div>
+        </div>
+
+    </section>
+<footer>
+    <div class="container">
+        <p>All copyrights reserved &copy; <span id="year"></span></p>
+        <p>designed by  <span>Mahmoud Ahmed</span></p>
+    </div>
+</footer>
+     <!-- js file -->
+    <script src="master.js"></script>
+</body>
+</html>
